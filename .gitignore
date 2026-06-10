@@ -4,3 +4,6 @@ kicadutil.jar
 *-backups
 *_old
 *-bak
+*.lck
+RGB-to-component-backups/
+RGB-to-component-covers-backups/
