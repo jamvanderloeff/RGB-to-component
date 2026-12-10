@@ -1,6 +1,6 @@
 Designator,Val,Package,Mid X,Mid Y,Rotation,Layer
 C1,1u,C_0805_2012Metric_Pad1.15x1.40mm_HandSolder,37.7,-77.5,90.0,top
-C10,100n,C_0805_2012Metric_Pad1.15x1.40mm_HandSolder,35.8,-48.6,0.0,top
+C10,100n,C_0805_2012Metric_Pad1.15x1.40mm_HandSolder,37.042,-48.854,0.0,top
 C11,100n,C_0805_2012Metric_Pad1.15x1.40mm_HandSolder,57.0,-68.0,90.0,top
 C12,100n,C_0805_2012Metric_Pad1.15x1.40mm_HandSolder,45.5,-92.8,180.0,top
 C13,100n,C_0805_2012Metric_Pad1.15x1.40mm_HandSolder,39.4,-63.3,-90.0,top
@@ -8,8 +8,8 @@ C14,100n,C_0805_2012Metric_Pad1.15x1.40mm_HandSolder,44.9,-68.65,180.0,top
 C2,1u,C_0805_2012Metric_Pad1.15x1.40mm_HandSolder,37.7,-81.3,-90.0,top
 C3,1u,C_0805_2012Metric_Pad1.15x1.40mm_HandSolder,37.7,-88.9,-90.0,top
 C4,100n,C_0805_2012Metric_Pad1.15x1.40mm_HandSolder,42.8,-78.7,180.0,top
-C5,10u,CP_EIA-3216-18_Kemet-A_Pad1.58x1.35mm_HandSolder,33.6,-44.5,90.0,top
-C7,100u,CP_EIA-3528-21_Kemet-B_Pad1.50x2.35mm_HandSolder,50.9,-48.0,270.0,top
+C5,10u,CP_Elec_4x5.4,33.994,-45.298,-90.0,top
+C7,10u,CP_Elec_4x5.4,50.25,-47.838,90.0,top
 C8,100n,C_0805_2012Metric_Pad1.15x1.40mm_HandSolder,39.4,-44.1,-90.0,top
 C9,10u,C_0805_2012Metric_Pad1.15x1.40mm_HandSolder,44.5,-49.6,180.0,top
 D101,LED,LED_0805_2012Metric,57.9,-46.9,-90.0,top
@@ -19,9 +19,10 @@ J1,VGA,VGA_CONN,24.5,-74.12,-90.0,top
 J3,USB_C_Receptacle_Power,USB_C_Receptacle_Generic_Power_Only,22.8,-47.6,90.0,top
 J4,SCART_CONN,SCART_CONN,30.29,-81.135,-90.0,top
 J5,3xRCA_CONN,3xRCA_CONN_SINGLE,64.79726,-62.0,90.0,top
+JP1,Jumper_3_Bridged12,SolderJumper-3_P1.3mm_Bridged12_Pad1.0x1.5mm,43.4,-55.1,-90.0,top
 JR1,Conn_Coaxial,Cheapo_RCA_single_edge,64.725,-90.6,-90.0,top
 JU1,Conn_Coaxial,Cheapo_RCA_single_edge,64.725,-103.62,-90.0,top
-L101,10uH,L_0805_2012Metric_Pad1.15x1.40mm_HandSolder,30.5,-43.1,0.0,top
+L101,10uH,L_0805_2012Metric_Pad1.15x1.40mm_HandSolder,29.168,-43.1,0.0,top
 R1,1k,R_0805_2012Metric_Pad1.15x1.40mm_HandSolder,44.5,-47.6,180.0,top
 R10,75,R_0805_2012Metric_Pad1.15x1.40mm_HandSolder,56.8,-79.0,90.0,top
 R101,1k,R_0805_2012Metric_Pad1.15x1.40mm_HandSolder,54.7,-49.6,0.0,top
@@ -52,7 +53,7 @@ R7,1k402,R_0805_2012Metric_Pad1.15x1.40mm_HandSolder,54.5,-60.0,-90.0,top
 R8,510,R_0805_2012Metric_Pad1.15x1.40mm_HandSolder,54.8,-79.0,90.0,top
 R9,75,R_0805_2012Metric_Pad1.15x1.40mm_HandSolder,57.8,-54.0,-90.0,top
 U1,SC6206B-65K5,SOT-23,42.646,-44.142,0.0,top
-U10,74HC86,TSSOP-14_4.4x5mm_P0.65mm,36.8,-53.4,0.0,top
+U10,74HC86,TSSOP-14_4.4x5mm_P0.65mm,36.788,-53.934,0.0,top
 U3,RS8752XK,SOIC-8_3.9x4.9mm_P1.27mm,53.0,-65.9,180.0,top
 U6,THS7374,TSSOP-14_4.4x5mm_P0.65mm,45.1,-88.9,270.0,top
 U8,LM1881,SOIC-8_3.9x4.9mm_P1.27mm,44.9,-64.9,270.0,top
