@@ -1,8 +1,7 @@
 Comment,Designator,Footprint,LCSC,Quantity
 100n,"C10,C11,C12,C13,C14,C4,C8",C_0805_2012Metric_Pad1.15x1.40mm_HandSolder,C14663,7
 10u,C9,C_0805_2012Metric_Pad1.15x1.40mm_HandSolder,C15850,1
-10u,C7,CP_Elec_4x5.4,C16133,1
-10u,C5,CP_Elec_4x5.4,C7171,1
+10u,"C5,C7",CP_Elec_4x5.4,C7171,2
 10uH,L101,L_0805_2012Metric_Pad1.15x1.40mm_HandSolder,C1046,1
 1k,"R1,R101,R14,R19,R20,R24",R_0805_2012Metric_Pad1.15x1.40mm_HandSolder,C17513,6
 1k27,"R13,R28",R_0805_2012Metric_Pad1.15x1.40mm_HandSolder,C228375,2
